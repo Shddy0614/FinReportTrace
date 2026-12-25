@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software and the two original detection papers when applicable."
+type: software
+title: "FinReportTrace"
+version: "1.0.0"
+authors:
+  - name: "FinReportTrace contributors"
+license: MIT
+keywords:
+  - financial text
+  - Chinese
+  - AI text detection

@@ -1,0 +1,529 @@
+{
+  "schema": 1,
+  "report_id": "demo",
+  "settings": {
+    "counter": "characters",
+    "budget": 510,
+    "min_chars": 50,
+    "mask_paragraphs": false
+  },
+  "layers": {
+    "raw_md_lines": [
+      {
+        "line_id": 0,
+        "raw_text": "# 青屿智造经营观察",
+        "line_type": "heading",
+        "section": "青屿智造经营观察"
+      },
+      {
+        "line_id": 1,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "青屿智造经营观察"
+      },
+      {
+        "line_id": 2,
+        "raw_text": "交付节奏回稳，产线切换时间缩短。我们选取虚构的青屿智造作为案例，观察小批量订单的生产安排及仓库周转变化。文中所有数据均为演示构造。",
+        "line_type": "text",
+        "section": "青屿智造经营观察"
+      },
+      {
+        "line_id": 3,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "青屿智造经营观察"
+      },
+      {
+        "line_id": 4,
+        "raw_text": "## 一、生产与交付",
+        "line_type": "heading",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 5,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 6,
+        "raw_text": "上半年新增订单集中在小批量产品，设计验证周期短于去年同期。青屿智造将部分生产环节移至第二车间，原先需要反复调试的设备现在可以连续运行，交付周期由十八天缩短到十五天。",
+        "line_type": "text",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 7,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 8,
+        "raw_text": "从客户结构看，试用客户增加带来的收入贡献仍然有限。随着测试陆续结束，下一季度的交付批次有望增加，但单批规模仍取决于客户验收时间。",
+        "line_type": "text",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 9,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 10,
+        "raw_text": "表1：季度经营指标",
+        "line_type": "table_caption",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 11,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 12,
+        "raw_text": "<table><tr><td>交付周期</td><td>15天</td></tr></table>",
+        "line_type": "table_html",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 13,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 14,
+        "raw_text": "资料来源：虚构示例数据",
+        "line_type": "source_note",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 15,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "一、生产与交付"
+      },
+      {
+        "line_id": 16,
+        "raw_text": "## 二、仓库周转",
+        "line_type": "heading",
+        "section": "二、仓库周转"
+      },
+      {
+        "line_id": 17,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "二、仓库周转"
+      },
+      {
+        "line_id": 18,
+        "raw_text": "公司将通用零部件从分散采购调整为按周集中采购，入库批次减少。由于新品试制仍需准备多种规格的材料，仓库周转天数的变化主要来自成熟产品，尚不能外推到全部品类。",
+        "line_type": "text",
+        "section": "二、仓库周转"
+      },
+      {
+        "line_id": 19,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "二、仓库周转"
+      },
+      {
+        "line_id": 20,
+        "raw_text": "## 三、盈利预测",
+        "line_type": "heading",
+        "section": "三、盈利预测"
+      },
+      {
+        "line_id": 21,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "三、盈利预测"
+      },
+      {
+        "line_id": 22,
+        "raw_text": "在维持现有采购安排的情况下，原料成本将随交付批次逐步确认。假设后续订单按期验收，预计全年交付规模较去年温和增长，新增设备折旧会影响短期利润。",
+        "line_type": "text",
+        "section": "三、盈利预测"
+      },
+      {
+        "line_id": 23,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "三、盈利预测"
+      },
+      {
+        "line_id": 24,
+        "raw_text": "## 风险提示",
+        "line_type": "heading",
+        "section": "风险提示"
+      },
+      {
+        "line_id": 25,
+        "raw_text": "",
+        "line_type": "empty",
+        "section": "风险提示"
+      },
+      {
+        "line_id": 26,
+        "raw_text": "新增产线的验收进度仍存在不确定性，若后续订单交付延后，公司现金回款周期可能延长，实际经营表现也可能受到影响。",
+        "line_type": "text",
+        "section": "风险提示"
+      }
+    ],
+    "clean_lines": [
+      {
+        "line_id": 0,
+        "text": "# 青屿智造经营观察",
+        "section": "青屿智造经营观察",
+        "include_for_detection": 0,
+        "exclude_reason": "heading"
+      },
+      {
+        "line_id": 1,
+        "text": "",
+        "section": "青屿智造经营观察",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 2,
+        "text": "交付节奏回稳，产线切换时间缩短。我们选取虚构的青屿智造作为案例，观察小批量订单的生产安排及仓库周转变化。文中所有数据均为演示构造。",
+        "section": "青屿智造经营观察",
+        "include_for_detection": 1,
+        "exclude_reason": null
+      },
+      {
+        "line_id": 3,
+        "text": "",
+        "section": "青屿智造经营观察",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 4,
+        "text": "## 一、生产与交付",
+        "section": "一、生产与交付",
+        "include_for_detection": 0,
+        "exclude_reason": "heading"
+      },
+      {
+        "line_id": 5,
+        "text": "",
+        "section": "一、生产与交付",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 6,
+        "text": "上半年新增订单集中在小批量产品，设计验证周期短于去年同期。青屿智造将部分生产环节移至第二车间，原先需要反复调试的设备现在可以连续运行，交付周期由十八天缩短到十五天。",
+        "section": "一、生产与交付",
+        "include_for_detection": 1,
+        "exclude_reason": null
+      },
+      {
+        "line_id": 7,
+        "text": "",
+        "section": "一、生产与交付",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 8,
+        "text": "从客户结构看，试用客户增加带来的收入贡献仍然有限。随着测试陆续结束，下一季度的交付批次有望增加，但单批规模仍取决于客户验收时间。",
+        "section": "一、生产与交付",
+        "include_for_detection": 1,
+        "exclude_reason": null
+      },
+      {
+        "line_id": 9,
+        "text": "",
+        "section": "一、生产与交付",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 10,
+        "text": "表1：季度经营指标",
+        "section": "一、生产与交付",
+        "include_for_detection": 0,
+        "exclude_reason": "table_caption"
+      },
+      {
+        "line_id": 11,
+        "text": "",
+        "section": "一、生产与交付",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 12,
+        "text": "<table><tr><td>交付周期</td><td>15天</td></tr></table>",
+        "section": "一、生产与交付",
+        "include_for_detection": 0,
+        "exclude_reason": "table_html"
+      },
+      {
+        "line_id": 13,
+        "text": "",
+        "section": "一、生产与交付",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 14,
+        "text": "资料来源：虚构示例数据",
+        "section": "一、生产与交付",
+        "include_for_detection": 0,
+        "exclude_reason": "source_note"
+      },
+      {
+        "line_id": 15,
+        "text": "",
+        "section": "一、生产与交付",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 16,
+        "text": "## 二、仓库周转",
+        "section": "二、仓库周转",
+        "include_for_detection": 0,
+        "exclude_reason": "heading"
+      },
+      {
+        "line_id": 17,
+        "text": "",
+        "section": "二、仓库周转",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 18,
+        "text": "公司将通用零部件从分散采购调整为按周集中采购，入库批次减少。由于新品试制仍需准备多种规格的材料，仓库周转天数的变化主要来自成熟产品，尚不能外推到全部品类。",
+        "section": "二、仓库周转",
+        "include_for_detection": 1,
+        "exclude_reason": null
+      },
+      {
+        "line_id": 19,
+        "text": "",
+        "section": "二、仓库周转",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 20,
+        "text": "## 三、盈利预测",
+        "section": "三、盈利预测",
+        "include_for_detection": 0,
+        "exclude_reason": "heading"
+      },
+      {
+        "line_id": 21,
+        "text": "",
+        "section": "三、盈利预测",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 22,
+        "text": "在维持现有采购安排的情况下，原料成本将随交付批次逐步确认。假设后续订单按期验收，预计全年交付规模较去年温和增长，新增设备折旧会影响短期利润。",
+        "section": "三、盈利预测",
+        "include_for_detection": 1,
+        "exclude_reason": null
+      },
+      {
+        "line_id": 23,
+        "text": "",
+        "section": "三、盈利预测",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 24,
+        "text": "## 风险提示",
+        "section": "风险提示",
+        "include_for_detection": 0,
+        "exclude_reason": "heading"
+      },
+      {
+        "line_id": 25,
+        "text": "",
+        "section": "风险提示",
+        "include_for_detection": 0,
+        "exclude_reason": "empty_line"
+      },
+      {
+        "line_id": 26,
+        "text": "新增产线的验收进度仍存在不确定性，若后续订单交付延后，公司现金回款周期可能延长，实际经营表现也可能受到影响。",
+        "section": "风险提示",
+        "include_for_detection": 0,
+        "exclude_reason": "skip_section"
+      }
+    ],
+    "paragraphs": [
+      {
+        "idx": 0,
+        "section_id": 0,
+        "text": "交付节奏回稳，产线切换时间缩短。我们选取虚构的青屿智造作为案例，观察小批量订单的生产安排及仓库周转变化。文中所有数据均为演示构造。",
+        "section": "青屿智造经营观察",
+        "chars": 65,
+        "content_type": "front",
+        "source_line_ids": [
+          2
+        ]
+      },
+      {
+        "idx": 1,
+        "section_id": 4,
+        "text": "上半年新增订单集中在小批量产品，设计验证周期短于去年同期。青屿智造将部分生产环节移至第二车间，原先需要反复调试的设备现在可以连续运行，交付周期由十八天缩短到十五天。",
+        "section": "一、生产与交付",
+        "chars": 82,
+        "content_type": "body",
+        "source_line_ids": [
+          6
+        ]
+      },
+      {
+        "idx": 2,
+        "section_id": 4,
+        "text": "从客户结构看，试用客户增加带来的收入贡献仍然有限。随着测试陆续结束，下一季度的交付批次有望增加，但单批规模仍取决于客户验收时间。",
+        "section": "一、生产与交付",
+        "chars": 64,
+        "content_type": "body",
+        "source_line_ids": [
+          8
+        ]
+      },
+      {
+        "idx": 3,
+        "section_id": 16,
+        "text": "公司将通用零部件从分散采购调整为按周集中采购，入库批次减少。由于新品试制仍需准备多种规格的材料，仓库周转天数的变化主要来自成熟产品，尚不能外推到全部品类。",
+        "section": "二、仓库周转",
+        "chars": 77,
+        "content_type": "body",
+        "source_line_ids": [
+          18
+        ]
+      },
+      {
+        "idx": 4,
+        "section_id": 20,
+        "text": "在维持现有采购安排的情况下，原料成本将随交付批次逐步确认。假设后续订单按期验收，预计全年交付规模较去年温和增长，新增设备折旧会影响短期利润。",
+        "section": "三、盈利预测",
+        "chars": 70,
+        "content_type": "forecast",
+        "source_line_ids": [
+          22
+        ]
+      }
+    ],
+    "detection_units": [
+      {
+        "unit_id": "demo_u0000",
+        "section": "青屿智造经营观察",
+        "content_type": "front",
+        "source_paragraph_ids": [
+          0
+        ],
+        "spans": [
+          {
+            "paragraph": 0,
+            "start": 0,
+            "end": 65
+          }
+        ],
+        "text": "交付节奏回稳，产线切换时间缩短。我们选取虚构的青屿智造作为案例，观察小批量订单的生产安排及仓库周转变化。文中所有数据均为演示构造。",
+        "chars": 65,
+        "bert_tokens": null,
+        "n_paragraphs": 1,
+        "truncated": false,
+        "unit_type": "single_paragraph",
+        "include_for_detection": 0
+      },
+      {
+        "unit_id": "demo_u0001",
+        "section": "一、生产与交付",
+        "content_type": "body",
+        "source_paragraph_ids": [
+          1,
+          2
+        ],
+        "spans": [
+          {
+            "paragraph": 1,
+            "start": 0,
+            "end": 82
+          },
+          {
+            "paragraph": 2,
+            "start": 0,
+            "end": 64
+          }
+        ],
+        "text": "上半年新增订单集中在小批量产品，设计验证周期短于去年同期。青屿智造将部分生产环节移至第二车间，原先需要反复调试的设备现在可以连续运行，交付周期由十八天缩短到十五天。从客户结构看，试用客户增加带来的收入贡献仍然有限。随着测试陆续结束，下一季度的交付批次有望增加，但单批规模仍取决于客户验收时间。",
+        "chars": 146,
+        "bert_tokens": null,
+        "n_paragraphs": 2,
+        "truncated": false,
+        "unit_type": "merged",
+        "include_for_detection": 1
+      },
+      {
+        "unit_id": "demo_u0002",
+        "section": "二、仓库周转",
+        "content_type": "body",
+        "source_paragraph_ids": [
+          3
+        ],
+        "spans": [
+          {
+            "paragraph": 3,
+            "start": 0,
+            "end": 77
+          }
+        ],
+        "text": "公司将通用零部件从分散采购调整为按周集中采购，入库批次减少。由于新品试制仍需准备多种规格的材料，仓库周转天数的变化主要来自成熟产品，尚不能外推到全部品类。",
+        "chars": 77,
+        "bert_tokens": null,
+        "n_paragraphs": 1,
+        "truncated": false,
+        "unit_type": "single_paragraph",
+        "include_for_detection": 1
+      },
+      {
+        "unit_id": "demo_u0003",
+        "section": "三、盈利预测",
+        "content_type": "forecast",
+        "source_paragraph_ids": [
+          4
+        ],
+        "spans": [
+          {
+            "paragraph": 4,
+            "start": 0,
+            "end": 70
+          }
+        ],
+        "text": "在维持现有采购安排的情况下，原料成本将随交付批次逐步确认。假设后续订单按期验收，预计全年交付规模较去年温和增长，新增设备折旧会影响短期利润。",
+        "chars": 70,
+        "bert_tokens": null,
+        "n_paragraphs": 1,
+        "truncated": false,
+        "unit_type": "single_paragraph",
+        "include_for_detection": 0
+      }
+    ]
+  },
+  "stats": {
+    "n_raw_lines": 27,
+    "n_clean_lines": 27,
+    "n_paragraphs": 5,
+    "n_detection_units": 4,
+    "n_detection_units_merged": 1,
+    "n_body": 2
+  },
+  "source_hash": "e85880a01442182ca51fa4599e9e743b0f4d8c5ceba65eaa04ae22bf26d9e791"
+}

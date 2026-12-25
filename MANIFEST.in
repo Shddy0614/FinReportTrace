@@ -1,0 +1,5 @@
+include README*.md CITATION.cff CHANGELOG.md CONTRIBUTING.md THIRD_PARTY_NOTICES.md
+include licenses/*.txt docs/*.md
+include examples/demo.pdf examples/demo.md examples/demo_corpus.json examples/industries.csv
+include scripts/*.py tests/*.py
+include configs/constraints-tested.txt Dockerfile .dockerignore
