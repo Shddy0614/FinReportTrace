@@ -1,5 +1,11 @@
 # FinReportTrace
 
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white)](pyproject.toml)
+[![PyTorch 2.8.0](https://img.shields.io/badge/PyTorch-2.8.0-EE4C2C?style=flat&logo=pytorch&logoColor=white)](configs/constraints-tested.txt)
+[![Transformers 4.57.6](https://img.shields.io/badge/Transformers-4.57.6-FFD21E?style=flat)](configs/constraints-tested.txt)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/Shddy0614/FinReportTrace/ci.yml?branch=main&style=flat&label=CI)](https://github.com/Shddy0614/FinReportTrace/actions/workflows/ci.yml)
+
 **AI-Generated Text Detection in Chinese Brokerage Research Reports**
 
 中文券商研报解析、四层语料构建与 AI 生成文本检测框架
